@@ -30,6 +30,7 @@ jobs:
           echo "<h1>Loading...</h1>" > www/index.html
           cp logo.png assets/icon-only.png
           cp logo.png assets/icon-foreground.png
+          cp logo.png assets/icon-background.png
           cp logo.png assets/splash.png
           npm install
           npm install @capacitor/assets --save-dev
